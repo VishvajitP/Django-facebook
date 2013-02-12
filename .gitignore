@@ -27,3 +27,5 @@ facebook_example/django_fb_test
 !.gitignore
 
 
+config.bat
+node_modules
