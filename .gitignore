@@ -34,3 +34,5 @@ htmlcov
 
 # But allow the gitignore file
 !.gitignore
+config.bat
+node_modules
